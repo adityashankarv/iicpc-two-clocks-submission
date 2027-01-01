@@ -1,0 +1,15 @@
+{
+  "name": "base3b_nr",
+  "description": "dev-set sweep",
+  "target": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "draft": null,
+  "server_args": [
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--no-cache-prompt",
+    "--no-repack"
+  ],
+  "spec_args": []
+}

@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:01<10:19,  1.84s/it]Loading weights:  36%|███▋      | 123/338 [00:02<00:02, 84.05it/s]Loading weights:  49%|████▉     | 165/338 [00:02<00:01, 87.46it/s]Loading weights:  57%|█████▋    | 192/338 [00:02<00:01, 90.96it/s]Loading weights:  63%|██████▎   | 213/338 [00:03<00:01, 82.76it/s]Loading weights:  68%|██████▊   | 229/338 [00:03<00:01, 84.48it/s]Loading weights:  72%|███████▏  | 243/338 [00:03<00:01, 83.47it/s]Loading weights:  75%|███████▌  | 255/338 [00:03<00:00, 84.22it/s]Loading weights:  79%|███████▉  | 267/338 [00:03<00:00, 86.90it/s]Loading weights:  83%|████████▎ | 279/338 [00:03<00:00, 74.50it/s]Loading weights:  86%|████████▌ | 291/338 [00:04<00:00, 64.14it/s]Loading weights:  90%|████████▉ | 303/338 [00:04<00:00, 60.34it/s]Loading weights:  92%|█████████▏| 310/338 [00:04<00:00, 60.56it/s]Loading weights:  94%|█████████▍| 317/338 [00:04<00:00, 47.44it/s]Loading weights:  97%|█████████▋| 327/338 [00:04<00:00, 50.27it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 68.25it/s]
+{'batch': 1, 'mode': 'separate', 'median_ms': 94.98, 'min_ms': 93.46, 'max_ms': 104.04, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 1, 'mode': 'batched', 'median_ms': 95.6, 'min_ms': 92.24, 'max_ms': 107.99, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 2, 'mode': 'separate', 'median_ms': 187.32, 'min_ms': 185.5, 'max_ms': 218.14, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 2, 'mode': 'batched', 'median_ms': 98.95, 'min_ms': 95.34, 'max_ms': 111.91, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 3, 'mode': 'separate', 'median_ms': 301.06, 'min_ms': 289.0, 'max_ms': 314.33, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 3, 'mode': 'batched', 'median_ms': 102.94, 'min_ms': 99.63, 'max_ms': 193.64, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 4, 'mode': 'separate', 'median_ms': 398.42, 'min_ms': 377.54, 'max_ms': 451.75, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 4, 'mode': 'batched', 'median_ms': 105.23, 'min_ms': 103.27, 'max_ms': 109.36, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 5, 'mode': 'separate', 'median_ms': 486.89, 'min_ms': 483.98, 'max_ms': 502.21, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 5, 'mode': 'batched', 'median_ms': 117.93, 'min_ms': 109.23, 'max_ms': 122.9, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 6, 'mode': 'separate', 'median_ms': 586.47, 'min_ms': 562.78, 'max_ms': 644.44, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 6, 'mode': 'batched', 'median_ms': 136.65, 'min_ms': 118.47, 'max_ms': 475.61, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 7, 'mode': 'separate', 'median_ms': 699.47, 'min_ms': 680.89, 'max_ms': 740.97, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 7, 'mode': 'batched', 'median_ms': 135.71, 'min_ms': 128.84, 'max_ms': 159.3, 'reps': 5, 'same_tokens_as_separate': True}
+{'batch': 8, 'mode': 'separate', 'median_ms': 868.07, 'min_ms': 849.68, 'max_ms': 892.25, 'reps': 5, 'same_tokens_as_separate': ''}
+{'batch': 8, 'mode': 'batched', 'median_ms': 157.77, 'min_ms': 135.13, 'max_ms': 163.0, 'reps': 5, 'same_tokens_as_separate': True}
+device cpu float16 2.12.0+cpu ctx 256

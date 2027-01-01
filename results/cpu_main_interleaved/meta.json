@@ -1,0 +1,92 @@
+{
+  "started_utc": "2026-12-06T08:35:43+00:00",
+  "hardware": {
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "nproc": 8,
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "mem_gib": 15.6,
+    "gpu": null
+  },
+  "load_avg_before": [
+    1.0537109375,
+    3.61181640625,
+    5.49658203125
+  ],
+  "llama_cpp_commit": "2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
+  "eval_file": "data/eval_set.jsonl",
+  "eval_sha256": "fcb722fa00f413b086245a6090b6f28f3b4cc5289fe5d0c1555df82ea0777971",
+  "n_prompts": 60,
+  "max_tokens": 256,
+  "seed": 1234,
+  "threads": 6,
+  "warmup_requests": 2,
+  "extra_server_args": [],
+  "configs": [
+    {
+      "name": "baseline",
+      "description": "Plain autoregressive greedy decoding with the target model only.",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": null,
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": []
+    },
+    {
+      "name": "spec_draft",
+      "description": "Speculative decoding: Qwen2.5-0.5B-Instruct Q8_0 drafts up to 8 tokens, Qwen2.5-1.5B-Instruct Q8_0 verifies (greedy).",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "8",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "baseline_rerun",
+      "description": "Identical to baseline, run again after spec_draft to check run-to-run determinism and drift.",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": null,
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": []
+    }
+  ],
+  "models": {
+    "qwen2.5-0.5b-instruct-q8_0.gguf": "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e",
+    "qwen2.5-1.5b-instruct-q8_0.gguf": "d7efb072e7724d25048a4fda0a3e10b04bdef5d06b1403a1c93bd9f1240a63c8"
+  },
+  "run_order": [
+    "baseline",
+    "spec_draft",
+    "baseline_rerun"
+  ],
+  "mode": "interleaved",
+  "load_avg_after": [
+    8.45654296875,
+    7.5341796875,
+    6.81591796875
+  ],
+  "finished_utc": "2026-12-06T08:57:48+00:00"
+}

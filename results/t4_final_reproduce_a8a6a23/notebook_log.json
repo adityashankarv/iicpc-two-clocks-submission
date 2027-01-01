@@ -1,0 +1,148 @@
+{
+ "summary": {
+  "head": "a8a6a2396aef112b0c8cb77b327507b0065ee59e",
+  "dry_run": false,
+  "rc": {
+   "pip pinned install": 0,
+   "version assert": 0,
+   "ENV": 0,
+   "default config": 0,
+   "PYTEST": 0,
+   "CANARY": 0,
+   "practice (README command)": 0,
+   "oracle (README command)": 0,
+   "metrics": 0,
+   "strict audit": 0
+  },
+  "token_comparison": "216/216 request-trials identical to committed results/practice.json"
+ },
+ "log": [
+  {
+   "label": "pip pinned install",
+   "cmd": [
+    "/usr/bin/python3",
+    "-m",
+    "pip",
+    "install",
+    "-q",
+    "-r",
+    "requirements-t4.txt",
+    "-r",
+    "requirements-dev.txt"
+   ],
+   "rc": 0,
+   "secs": 184.4,
+   "tail": "ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\nipython 7.34.0 requires jedi>=0.16, which is not installed.\ncuda-python 13.0.3 requires cuda-bindings~=13.0.3, but you have cuda-bindings 12.9.11 which is incompatible.\nlibraft-cu13 26.6.0 requires cuda-toolkit[cublas,curand,cusolver,cusparse]==13.*, but you have cuda-toolkit 12.6.3 which is incompatible.\ncuml-cu13 26.6.0 requires cuda-toolkit[cublas,cufft,curand,cusolver,cusparse]==13.*, but you have cuda-toolkit 12.6.3 which is incompatible.\ncudf-cu13 26.6.0 requires cuda-toolkit[nvcc,nvrtc]==13.*, but you have cuda-toolkit 12.6.3 which is incompatible.\nlibcuvs-cu13 26.6.0 requires cuda-toolkit[cublas,curand,cusolver,cusparse,nvrtc]==13.*, but you have cuda-toolkit 12.6.3 which is incompatible.\nlibcugraph-cu13 26.6.0 requires cuda-toolkit[cublas,curand,cusolver,cusparse,nvrtc]==13.*, but you have cuda-toolkit 12.6.3 which is incompatible.\nlibcuml-cu13 26.6.0 requires cuda-toolkit[cublas,cufft,curand,cusolver,cusparse]==13.*, but you have cuda-toolkit 12.6.3 which is incompatible.\nbigframes 2.55.0 requires setuptools>=84.1.0, but you have setuptools 81.0.0 which is incompatible.\n"
+  },
+  {
+   "label": "version assert",
+   "cmd": [
+    "/usr/bin/python3",
+    "-c",
+    "import torch, transformers; assert torch.__version__=='2.12.0+cu126' and transformers.__version__=='5.15.1', (torch.__version__, transformers.__version__); print('pinned env ok')"
+   ],
+   "rc": 0,
+   "secs": 10.7,
+   "tail": "pinned env ok\n"
+  },
+  {
+   "label": "ENV",
+   "cmd": [
+    "/usr/bin/python3",
+    "-c",
+    "import torch, transformers, platform; print('ENV torch', torch.__version__, '| transformers', transformers.__version__, '| cuda', torch.version.cuda, '| gpu', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'none', '| python', platform.python_version())"
+   ],
+   "rc": 0,
+   "secs": 5.0,
+   "tail": "ENV torch 2.12.0+cu126 | transformers 5.15.1 | cuda 12.6 | gpu Tesla T4 | python 3.13.18\n"
+  },
+  {
+   "label": "default config",
+   "cmd": [
+    "/usr/bin/python3",
+    "-c",
+    "import submission, json; print('DEFAULTS', json.dumps({v: submission.VARIANTS[v] for v in submission.VARIANTS}, sort_keys=True))"
+   ],
+   "rc": 0,
+   "secs": 13.6,
+   "tail": "DEFAULTS {\"ablation\": {\"adaptive_exact_streams\": true, \"batched_decode\": false, \"defer_prefill_on_rebuild\": true, \"exact_streams\": 4, \"hedge\": \"auto\", \"hedge_tau\": 0.04, \"interleave_batch_prefill\": true, \"lean_decode\": true, \"overlap_prefill\": false, \"prefix_cache\": true, \"rebuild_budget\": 2, \"rolling_checkpoint\": true}, \"optimized\": {\"adaptive_exact_streams\": true, \"batched_decode\": true, \"defer_prefill_on_rebuild\": true, \"exact_streams\": 4, \"hedge\": \"auto\", \"hedge_tau\": 0.04, \"interleave_batch_prefill\": true, \"lean_decode\": true, \"overlap_prefill\": false, \"prefix_cache\": true, \"rebuild_budget\": 2, \"rolling_checkpoint\": true}}\n"
+  },
+  {
+   "label": "PYTEST",
+   "cmd": [
+    "/usr/bin/python3",
+    "-m",
+    "pytest",
+    "-q",
+    "tests/"
+   ],
+   "rc": 0,
+   "secs": 52.8,
+   "tail": ".......................................................................  [100%]\n71 passed in 48.84s\n"
+  },
+  {
+   "label": "CANARY",
+   "cmd": [
+    "/usr/bin/python3",
+    "scripts/check_public_canary.py",
+    "cuda",
+    "float16"
+   ],
+   "rc": 0,
+   "secs": 58.6,
+   "tail": "Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n\nLoading weights:   0%|          | 0/338 [00:00<?, ?it/s]\nLoading weights:   0%|          | 1/338 [00:00<03:35,  1.56it/s]\nLoading weights:  15%|\u2588\u258c        | 51/338 [00:00<00:03, 90.70it/s]\nLoading weights:  23%|\u2588\u2588\u258e       | 78/338 [00:00<00:02, 106.13it/s]\nLoading weights:  29%|\u2588\u2588\u2589       | 99/338 [00:01<00:02, 116.94it/s]\nLoading weights:  35%|\u2588\u2588\u2588\u258d      | 118/338 [00:01<00:01, 129.31it/s]\nLoading weights:  40%|\u2588\u2588\u2588\u2588      | 136/338 [00:01<00:01, 122.69it/s]\nLoading weights:  45%|\u2588\u2588\u2588\u2588\u258d     | 152/338 [00:01<00:01, 129.32it/s]\nLoading weights:  51%|\u2588\u2588\u2588\u2588\u2588     | 171/338 [00:01<00:01, 133.68it/s]\nLoading weights:  55%|\u2588\u2588\u2588\u2588\u2588\u258c    | 187/338 [00:01<00:01, 133.72it/s]\nLoading weights:  61%|\u2588\u2588\u2588\u2588\u2588\u2588    | 207/338 [00:01<00:00, 139.44it/s]\nLoading weights:  66%|\u2588\u2588\u2588\u2588\u2588\u2588\u258c   | 222/338 [00:01<00:00, 137.94it/s]\nLoading weights:  71%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588   | 239/338 [00:02<00:00, 138.38it/s]\nLoading weights:  75%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c  | 254/338 [00:02<00:00, 141.25it/s]\nLoading weights:  80%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589  | 269/338 [00:02<00:00, 120.31it/s]\nLoading weights:  83%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e | 282/338 [00:02<00:00, 113.31it/s]\nLoading weights:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 304/338 [00:02<00:00, 134.55it/s]\nLoading weights:  94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 319/338 [00:02<00:00, 130.55it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 338/338 [00:02<00:00, 119.82it/s]\nfloat16 optimized [16, 13, 220, 16] MATCH\nfloat16 ablation [16, 13, 220, 16] MATCH\n"
+  },
+  {
+   "label": "practice (README command)",
+   "cmd": [
+    "/usr/bin/python3",
+    "-m",
+    "twoclocks.practice",
+    "--out",
+    "results/practice.json"
+   ],
+   "rc": 0,
+   "secs": 210.6,
+   "tail": "\nLoading weights:   0%|          | 0/338 [00:00<?, ?it/s]\nLoading weights:   0%|          | 1/338 [00:00<03:54,  1.44it/s]\nLoading weights:  22%|\u2588\u2588\u258f       | 75/338 [00:00<00:02, 125.11it/s]\nLoading weights:  34%|\u2588\u2588\u2588\u258d      | 115/338 [00:01<00:01, 134.02it/s]\nLoading weights:  43%|\u2588\u2588\u2588\u2588\u258e     | 144/338 [00:01<00:01, 149.33it/s]\nLoading weights:  50%|\u2588\u2588\u2588\u2588\u2588     | 169/338 [00:01<00:01, 156.38it/s]\nLoading weights:  57%|\u2588\u2588\u2588\u2588\u2588\u258b    | 192/338 [00:01<00:01, 98.26it/s] \nLoading weights:  62%|\u2588\u2588\u2588\u2588\u2588\u2588\u258f   | 209/338 [00:02<00:01, 87.22it/s]\nLoading weights:  68%|\u2588\u2588\u2588\u2588\u2588\u2588\u258a   | 231/338 [00:02<00:01, 104.74it/s]\nLoading weights:  73%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e  | 247/338 [00:02<00:00, 113.69it/s]\nLoading weights:  79%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589  | 267/338 [00:02<00:00, 129.88it/s]\nLoading weights:  84%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d | 284/338 [00:02<00:00, 131.94it/s]\nLoading weights:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 303/338 [00:02<00:00, 144.82it/s]\nLoading weights:  95%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 320/338 [00:02<00:00, 136.34it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 338/338 [00:02<00:00, 117.26it/s]\n[19:42:03] burst    baseline  trial 1: 11.6s steps=60 {'steps': 60, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 30, 'prefill_tokens': 3840, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}\n[19:42:15] burst    baseline  trial 2: 11.6s steps=60 {'steps': 60, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 30, 'prefill_tokens': 3840, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}\n[19:42:26] burst    baseline  trial 3: 11.6s steps=60 {'steps': 60, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 30, 'prefill_tokens': 3840, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}\n[19:42:35] burst    optimized trial 1: 6.8s steps=60 {'steps': 60, 'decode_forwards': 111, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 0, 'exact_stream_tokens': 1, 'exact_stream_forwards': 1, 'hedge_extra_forwards': 52, 'hedge_events': 7, 'chunked_rebuild_steps': 27, 'deferred_prefill_steps': 27}\n[19:42:41] burst    optimized trial 2: 6.1s steps=60 {'steps': 60, 'decode_forwards': 111, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 0, 'exact_stream_tokens': 1, 'exact_stream_forwards': 1, 'hedge_extra_forwards': 52, 'hedge_events': 7, 'chunked_rebuild_steps': 27, 'deferred_prefill_steps': 27}\n[19:42:48] burst    optimized trial 3: 6.8s steps=60 {'steps': 60, 'decode_forwards': 111, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 0, 'exact_stream_tokens': 1, 'exact_stream_forwards': 1, 'hedge_extra_forwards': 52, 'hedge_events': 7, 'chunked_rebuild_steps': 27, 'deferred_prefill_steps': 27}\n[19:42:58] burst    ablation  trial 1: 9.5s steps=57 {'steps': 57, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 1}\n[19:43:08] burst    ablation  trial 2: 9.8s steps=57 {'steps': 57, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 1}\n[19:43:17] burst    ablation  trial 3: 9.8s steps=57 {'steps': 57, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 1}\n[19:43:31] pressure baseline  trial 1: 13.2s steps=67 {'steps': 67, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 52, 'prefill_tokens': 6656, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}\n[19:43:44] pressure baseline  trial 2: 13.2s steps=67 {'steps': 67, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 52, 'prefill_tokens': 6656, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}\n[19:43:57] pressure baseline  trial 3: 13.3s steps=67 {'steps': 67, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 52, 'prefill_tokens': 6656, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}\n[19:44:08] pressure optimized trial 1: 10.5s steps=83 {'steps': 83, 'decode_forwards': 240, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 0, 'exact_stream_tokens': 188, 'exact_stream_forwards': 188, 'interleaved_prefill_steps': 21, 'interleaved_batch_steps': 20, 'hedge_extra_forwards': 0}\n[19:44:19] pressure optimized trial 2: 10.4s steps=83 {'steps': 83, 'decode_forwards': 240, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 0, 'exact_stream_tokens': 188, 'exact_stream_forwards': 188, 'interleaved_prefill_steps': 21, 'interleaved_batch_steps': 20, 'hedge_extra_forwards': 0}\n[19:44:29] pressure optimized trial 3: 10.4s steps=83 {'steps': 83, 'decode_forwards': 240, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 0, 'exact_stream_tokens': 188, 'exact_stream_forwards': 188, 'interleaved_prefill_steps': 21, 'interleaved_batch_steps': 20, 'hedge_extra_forwards': 0}\n[19:44:41] pressure ablation  trial 1: 11.7s steps=63 {'steps': 63, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 1}\n[19:44:53] pressure ablation  trial 2: 11.7s steps=63 {'steps': 63, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 1}\n[19:45:04] pressure ablation  trial 3: 11.6s steps=63 {'steps': 63, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 1}\nwrote results/practice.json\n"
+  },
+  {
+   "label": "oracle (README command)",
+   "cmd": [
+    "/usr/bin/python3",
+    "-m",
+    "twoclocks.oracle",
+    "--out",
+    "results/oracle_t4_fp16.json"
+   ],
+   "rc": 0,
+   "secs": 38.9,
+   "tail": "\nLoading weights:   0%|          | 0/338 [00:00<?, ?it/s]\nLoading weights:   0%|          | 1/338 [00:00<03:37,  1.55it/s]\nLoading weights:  19%|\u2588\u2589        | 65/338 [00:00<00:02, 115.62it/s]\nLoading weights:  30%|\u2588\u2588\u2589       | 100/338 [00:00<00:01, 132.29it/s]\nLoading weights:  38%|\u2588\u2588\u2588\u258a      | 127/338 [00:01<00:01, 143.61it/s]\nLoading weights:  44%|\u2588\u2588\u2588\u2588\u258d     | 150/338 [00:01<00:01, 147.80it/s]\nLoading weights:  51%|\u2588\u2588\u2588\u2588\u2588     | 171/338 [00:01<00:01, 159.48it/s]\nLoading weights:  57%|\u2588\u2588\u2588\u2588\u2588\u258b    | 192/338 [00:01<00:00, 160.89it/s]\nLoading weights:  63%|\u2588\u2588\u2588\u2588\u2588\u2588\u258e   | 212/338 [00:01<00:00, 155.41it/s]\nLoading weights:  68%|\u2588\u2588\u2588\u2588\u2588\u2588\u258a   | 231/338 [00:01<00:00, 161.51it/s]\nLoading weights:  74%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e  | 249/338 [00:01<00:00, 155.11it/s]\nLoading weights:  79%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589  | 267/338 [00:01<00:00, 158.08it/s]\nLoading weights:  84%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d | 284/338 [00:02<00:00, 149.36it/s]\nLoading weights:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 303/338 [00:02<00:00, 138.24it/s]\nLoading weights:  94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 318/338 [00:02<00:00, 139.85it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 338/338 [00:02<00:00, 137.70it/s]\nburst done\npressure done\n"
+  },
+  {
+   "label": "metrics",
+   "cmd": [
+    "/usr/bin/python3",
+    "-m",
+    "twoclocks.metrics",
+    "results/practice.json",
+    "--oracle",
+    "results/oracle_t4_fp16.json"
+   ],
+   "rc": 0,
+   "secs": 0.1,
+   "tail": "# Practice summary (official T4)\n\ndevice=cuda dtype=float16 torch=2.12.0+cu126 transformers=5.15.1 threads=1 at 2026-12-25T19:41:51+0000\n\nMedians over trials. Exact = min over trials of the fraction of requests that match the oracle.\n\n| workload | variant | exact (min) | makespan ms | p95 TTFT ms | p95 worst steady gap ms | peak MiB |\n|---|---|---:|---:|---:|---:|---:|\n| burst | baseline | 1.000 | 11605 | 8266 | n/a | 3145 |\n| burst | optimized | 1.000 | 6754 | 3645 | n/a | 3165 |\n| burst | ablation | 1.000 | 9768 | 6575 | n/a | 3145 |\n| pressure | baseline | 1.000 | 13184 | 11822 | 386 | 3161 |\n| pressure | optimized | 1.000 | 10444 | 9467 | 237 | 3241 |\n| pressure | ablation | 1.000 | 11675 | 10044 | 281 | 3260 |\n\nProjected latency points on the PRACTICE traces (official formula `20*min(1, B/(2T))`, our baseline as B):\n\n- burst: ttft_p95_ms B=8266 ms, T=3645 ms, B/T=2.27x, guards={'all_exact': True, 'makespan_ok': True}, points=20.00/20 (if eligible 20.00)\n- pressure: gap_p95_ms B=386 ms, T=237 ms, B/T=1.63x, guards={'all_exact': True, 'makespan_ok': True, 'ttft_ok': True}, points=16.32/20 (if eligible 16.32)\n\n"
+  },
+  {
+   "label": "strict audit",
+   "cmd": [
+    "/usr/bin/python3",
+    "scripts/audit_practice.py",
+    "--out",
+    "results/strict_audit.json"
+   ],
+   "rc": 0,
+   "secs": 0.1,
+   "tail": "Verified 18 stored trials against recorded independent oracle.\nburst: 2.2679x; guards={'exact': True, 'makespan': True}; projected practice points=20.0000\npressure: 1.6318x; guards={'exact': True, 'makespan': True, 'ttft': True}; projected practice points=16.3181\nHistorical evidence only; no model rerun or judged result.\n"
+  }
+ ]
+}

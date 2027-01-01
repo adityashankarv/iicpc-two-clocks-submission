@@ -1,0 +1,67 @@
+[
+ {
+  "config": "A_auto",
+  "exact": "1.000",
+  "burst": "8382->4931 (1.70x)",
+  "b_pts": 16.99738275026665,
+  "pressure": "429->1911 (0.22x)",
+  "p_pts": 2.2449713864120593,
+  "total": 19.242354136678706,
+  "audit": 0,
+  "stress": "10/10",
+  "stress_rc": 0,
+  "guards_ok": true
+ },
+ {
+  "config": "G1_rolling",
+  "exact": "1.000",
+  "burst": "8232->3649 (2.26x)",
+  "b_pts": 20,
+  "pressure": "399->818 (0.49x)",
+  "p_pts": 4.879172039906913,
+  "total": 24.879172039906912,
+  "audit": 0,
+  "stress": "n/a",
+  "stress_rc": "n/a",
+  "guards_ok": true
+ },
+ {
+  "config": "G2_hybrid",
+  "exact": "1.000",
+  "burst": "8400->5963 (1.41x)",
+  "b_pts": 14.087592659808696,
+  "pressure": "386->333 (1.16x)",
+  "p_pts": 11.620513391364486,
+  "total": 25.708106051173182,
+  "audit": 0,
+  "stress": "10/10",
+  "stress_rc": 0,
+  "guards_ok": true
+ },
+ {
+  "config": "G3_adaptive",
+  "exact": "1.000",
+  "burst": "8364->4000 (2.09x)",
+  "b_pts": 20,
+  "pressure": "343->294 (1.17x)",
+  "p_pts": 11.680406814989105,
+  "total": 31.680406814989105,
+  "audit": 0,
+  "stress": "10/10",
+  "stress_rc": 0,
+  "guards_ok": true
+ },
+ {
+  "config": "G3_interleave",
+  "exact": "1.000",
+  "burst": "8175->3801 (2.15x)",
+  "b_pts": 20,
+  "pressure": "369->273 (1.35x)",
+  "p_pts": 13.508547922579396,
+  "total": 33.508547922579396,
+  "audit": 0,
+  "stress": "10/10",
+  "stress_rc": 0,
+  "guards_ok": true
+ }
+]

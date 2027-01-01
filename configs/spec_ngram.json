@@ -1,0 +1,19 @@
+{
+  "name": "spec_ngram",
+  "description": "Extra: draft-free n-gram (prompt-lookup style) speculation, ngram-simple, target 1.5B Q8_0.",
+  "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+  "draft": null,
+  "server_args": [
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--no-cache-prompt"
+  ],
+  "spec_args": [
+    "--spec-type",
+    "ngram-simple",
+    "--spec-draft-n-max",
+    "16"
+  ]
+}

@@ -1,0 +1,17 @@
+batch,mode,median_ms,min_ms,max_ms,reps,same_tokens_as_separate
+1,separate,94.98,93.46,104.04,5,
+1,batched,95.6,92.24,107.99,5,True
+2,separate,187.32,185.5,218.14,5,
+2,batched,98.95,95.34,111.91,5,True
+3,separate,301.06,289.0,314.33,5,
+3,batched,102.94,99.63,193.64,5,True
+4,separate,398.42,377.54,451.75,5,
+4,batched,105.23,103.27,109.36,5,True
+5,separate,486.89,483.98,502.21,5,
+5,batched,117.93,109.23,122.9,5,True
+6,separate,586.47,562.78,644.44,5,
+6,batched,136.65,118.47,475.61,5,True
+7,separate,699.47,680.89,740.97,5,
+7,batched,135.71,128.84,159.3,5,True
+8,separate,868.07,849.68,892.25,5,
+8,batched,157.77,135.13,163.0,5,True

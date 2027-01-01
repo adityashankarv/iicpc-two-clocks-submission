@@ -1,0 +1,202 @@
+[baseline] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -c 4096 -np 1 --no-cache-prompt
+[spec_draft] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18081 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 8 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt
+[baseline_rerun] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18082 -t 6 -tb 6 -c 4096 -np 1 --no-cache-prompt
+[baseline] 1/60 gsm8k-0015: 256 tok, 6.20s, 43.8 tok/s
+[spec_draft] 1/60 gsm8k-0015: 256 tok, 6.65s, 40.9 tok/s
+[baseline_rerun] 1/60 gsm8k-0015: 256 tok, 6.38s, 43.5 tok/s
+[spec_draft] 2/60 gsm8k-0029: 150 tok, 3.83s, 51.9 tok/s
+[baseline_rerun] 2/60 gsm8k-0029: 150 tok, 3.38s, 48.3 tok/s
+[baseline] 2/60 gsm8k-0029: 150 tok, 3.93s, 44.1 tok/s
+[baseline_rerun] 3/60 gsm8k-0032: 256 tok, 7.23s, 37.9 tok/s
+[baseline] 3/60 gsm8k-0032: 182 tok, 4.88s, 43.4 tok/s
+[spec_draft] 3/60 gsm8k-0032: 182 tok, 5.85s, 35.4 tok/s
+[baseline] 4/60 gsm8k-0035: 146 tok, 3.85s, 40.7 tok/s
+[spec_draft] 4/60 gsm8k-0035: 146 tok, 3.57s, 44.5 tok/s
+[baseline_rerun] 4/60 gsm8k-0035: 146 tok, 4.70s, 35.6 tok/s
+[spec_draft] 5/60 gsm8k-0063: 256 tok, 5.42s, 51.0 tok/s
+[baseline_rerun] 5/60 gsm8k-0063: 256 tok, 6.86s, 39.2 tok/s
+[baseline] 5/60 gsm8k-0063: 256 tok, 7.02s, 39.8 tok/s
+[baseline_rerun] 6/60 gsm8k-0071: 174 tok, 4.85s, 39.4 tok/s
+[baseline] 6/60 gsm8k-0071: 174 tok, 4.71s, 40.7 tok/s
+[spec_draft] 6/60 gsm8k-0071: 174 tok, 4.66s, 45.0 tok/s
+[baseline] 7/60 gsm8k-0094: 253 tok, 6.40s, 41.1 tok/s
+[spec_draft] 7/60 gsm8k-0094: 256 tok, 5.19s, 53.6 tok/s
+[baseline_rerun] 7/60 gsm8k-0094: 242 tok, 6.33s, 40.8 tok/s
+[spec_draft] 8/60 gsm8k-0129: 256 tok, 5.93s, 45.4 tok/s
+[baseline_rerun] 8/60 gsm8k-0129: 256 tok, 6.59s, 41.2 tok/s
+[baseline] 8/60 gsm8k-0129: 256 tok, 6.72s, 40.1 tok/s
+[baseline_rerun] 9/60 gsm8k-0132: 210 tok, 5.61s, 40.4 tok/s
+[baseline] 9/60 gsm8k-0132: 210 tok, 5.37s, 41.1 tok/s
+[spec_draft] 9/60 gsm8k-0132: 216 tok, 4.74s, 49.7 tok/s
+[baseline] 10/60 gsm8k-0140: 136 tok, 3.52s, 41.1 tok/s
+[spec_draft] 10/60 gsm8k-0140: 136 tok, 3.59s, 45.7 tok/s
+[baseline_rerun] 10/60 gsm8k-0140: 136 tok, 3.82s, 38.4 tok/s
+[spec_draft] 11/60 gsm8k-0171: 255 tok, 5.93s, 45.1 tok/s
+[baseline_rerun] 11/60 gsm8k-0171: 256 tok, 6.62s, 40.2 tok/s
+[baseline] 11/60 gsm8k-0171: 254 tok, 6.57s, 40.1 tok/s
+[baseline_rerun] 12/60 gsm8k-0182: 256 tok, 6.67s, 40.0 tok/s
+[baseline] 12/60 gsm8k-0182: 256 tok, 6.86s, 39.3 tok/s
+[spec_draft] 12/60 gsm8k-0182: 256 tok, 5.30s, 52.4 tok/s
+[baseline] 13/60 gsm8k-0185: 218 tok, 5.64s, 40.1 tok/s
+[spec_draft] 13/60 gsm8k-0185: 110 tok, 2.89s, 51.0 tok/s
+[baseline_rerun] 13/60 gsm8k-0185: 110 tok, 3.18s, 41.1 tok/s
+[spec_draft] 14/60 gsm8k-0186: 256 tok, 5.84s, 46.6 tok/s
+[baseline_rerun] 14/60 gsm8k-0186: 256 tok, 6.69s, 40.3 tok/s
+[baseline] 14/60 gsm8k-0186: 256 tok, 6.69s, 40.4 tok/s
+[baseline_rerun] 15/60 gsm8k-0201: 256 tok, 6.62s, 40.4 tok/s
+[baseline] 15/60 gsm8k-0201: 256 tok, 6.58s, 40.9 tok/s
+[spec_draft] 15/60 gsm8k-0201: 256 tok, 6.14s, 44.4 tok/s
+[baseline] 16/60 gsm8k-0234: 256 tok, 6.69s, 40.7 tok/s
+[spec_draft] 16/60 gsm8k-0234: 256 tok, 5.89s, 46.2 tok/s
+[baseline_rerun] 16/60 gsm8k-0234: 256 tok, 6.82s, 40.4 tok/s
+[spec_draft] 17/60 gsm8k-0239: 256 tok, 4.59s, 60.2 tok/s
+[baseline_rerun] 17/60 gsm8k-0239: 196 tok, 5.22s, 39.9 tok/s
+[baseline] 17/60 gsm8k-0239: 256 tok, 6.60s, 40.8 tok/s
+[baseline_rerun] 18/60 gsm8k-0304: 243 tok, 6.53s, 39.2 tok/s
+[baseline] 18/60 gsm8k-0304: 239 tok, 6.10s, 41.8 tok/s
+[spec_draft] 18/60 gsm8k-0304: 244 tok, 5.43s, 48.0 tok/s
+[baseline] 19/60 gsm8k-0374: 236 tok, 6.14s, 40.3 tok/s
+[spec_draft] 19/60 gsm8k-0374: 236 tok, 6.26s, 39.6 tok/s
+[baseline_rerun] 19/60 gsm8k-0374: 226 tok, 5.91s, 40.8 tok/s
+[spec_draft] 20/60 gsm8k-0484: 227 tok, 4.46s, 54.2 tok/s
+[baseline_rerun] 20/60 gsm8k-0484: 227 tok, 5.88s, 40.6 tok/s
+[baseline] 20/60 gsm8k-0484: 175 tok, 4.48s, 41.4 tok/s
+[baseline_rerun] 21/60 gsm8k-0511: 116 tok, 3.09s, 40.4 tok/s
+[baseline] 21/60 gsm8k-0511: 116 tok, 2.94s, 42.6 tok/s
+[spec_draft] 21/60 gsm8k-0511: 116 tok, 2.72s, 57.4 tok/s
+[baseline] 22/60 gsm8k-0552: 231 tok, 6.19s, 38.9 tok/s
+[spec_draft] 22/60 gsm8k-0552: 244 tok, 4.70s, 55.1 tok/s
+[baseline_rerun] 22/60 gsm8k-0552: 231 tok, 5.93s, 41.5 tok/s
+[spec_draft] 23/60 gsm8k-0619: 160 tok, 3.59s, 48.4 tok/s
+[baseline_rerun] 23/60 gsm8k-0619: 163 tok, 4.77s, 36.5 tok/s
+[baseline] 23/60 gsm8k-0619: 162 tok, 4.47s, 41.3 tok/s
+[baseline_rerun] 24/60 gsm8k-0708: 67 tok, 1.81s, 42.5 tok/s
+[baseline] 24/60 gsm8k-0708: 67 tok, 1.72s, 43.5 tok/s
+[spec_draft] 24/60 gsm8k-0708: 67 tok, 1.82s, 44.2 tok/s
+[baseline] 25/60 gsm8k-0726: 256 tok, 6.34s, 42.0 tok/s
+[spec_draft] 25/60 gsm8k-0726: 173 tok, 3.43s, 55.1 tok/s
+[baseline_rerun] 25/60 gsm8k-0726: 256 tok, 7.16s, 37.6 tok/s
+[spec_draft] 26/60 gsm8k-0902: 186 tok, 4.29s, 48.7 tok/s
+[baseline_rerun] 26/60 gsm8k-0902: 188 tok, 5.25s, 37.3 tok/s
+[baseline] 26/60 gsm8k-0902: 180 tok, 4.68s, 40.3 tok/s
+[baseline_rerun] 27/60 gsm8k-0949: 256 tok, 6.82s, 38.8 tok/s
+[baseline] 27/60 gsm8k-0949: 256 tok, 6.22s, 42.5 tok/s
+[spec_draft] 27/60 gsm8k-0949: 256 tok, 5.53s, 49.3 tok/s
+[baseline] 28/60 gsm8k-0954: 169 tok, 4.46s, 42.7 tok/s
+[spec_draft] 28/60 gsm8k-0954: 256 tok, 6.11s, 43.7 tok/s
+[baseline_rerun] 28/60 gsm8k-0954: 169 tok, 4.46s, 40.6 tok/s
+[spec_draft] 29/60 gsm8k-0985: 143 tok, 2.70s, 57.3 tok/s
+[baseline_rerun] 29/60 gsm8k-0985: 166 tok, 17.41s, 9.6 tok/s
+[baseline] 29/60 gsm8k-0985: 163 tok, 6.27s, 33.2 tok/s
+[baseline_rerun] 30/60 gsm8k-0991: 256 tok, 8.42s, 35.1 tok/s
+[baseline] 30/60 gsm8k-0991: 256 tok, 8.11s, 32.9 tok/s
+[spec_draft] 30/60 gsm8k-0991: 256 tok, 9.11s, 36.6 tok/s
+[baseline] 31/60 gsm8k-0996: 256 tok, 8.58s, 34.4 tok/s
+[spec_draft] 31/60 gsm8k-0996: 256 tok, 6.21s, 48.1 tok/s
+[baseline_rerun] 31/60 gsm8k-0996: 256 tok, 8.07s, 35.7 tok/s
+[spec_draft] 32/60 gsm8k-1030: 256 tok, 8.78s, 41.1 tok/s
+[baseline_rerun] 32/60 gsm8k-1030: 256 tok, 9.20s, 30.6 tok/s
+[baseline] 32/60 gsm8k-1030: 256 tok, 10.00s, 34.0 tok/s
+[baseline_rerun] 33/60 gsm8k-1054: 163 tok, 4.53s, 39.0 tok/s
+[baseline] 33/60 gsm8k-1054: 160 tok, 4.57s, 37.0 tok/s
+[spec_draft] 33/60 gsm8k-1054: 205 tok, 6.24s, 38.1 tok/s
+[baseline] 34/60 gsm8k-1108: 141 tok, 4.55s, 36.0 tok/s
+[spec_draft] 34/60 gsm8k-1108: 126 tok, 3.75s, 37.6 tok/s
+[baseline_rerun] 34/60 gsm8k-1108: 132 tok, 4.50s, 35.9 tok/s
+[spec_draft] 35/60 gsm8k-1139: 256 tok, 7.11s, 44.0 tok/s
+[baseline_rerun] 35/60 gsm8k-1139: 256 tok, 7.06s, 37.8 tok/s
+[baseline] 35/60 gsm8k-1139: 256 tok, 6.85s, 39.0 tok/s
+[baseline_rerun] 36/60 gsm8k-1185: 256 tok, 6.86s, 39.0 tok/s
+[baseline] 36/60 gsm8k-1185: 256 tok, 7.01s, 38.2 tok/s
+[spec_draft] 36/60 gsm8k-1185: 256 tok, 5.38s, 51.5 tok/s
+[baseline] 37/60 gsm8k-1192: 256 tok, 7.20s, 37.4 tok/s
+[spec_draft] 37/60 gsm8k-1192: 231 tok, 5.88s, 43.2 tok/s
+[baseline_rerun] 37/60 gsm8k-1192: 256 tok, 7.04s, 40.1 tok/s
+[spec_draft] 38/60 gsm8k-1231: 256 tok, 4.48s, 60.7 tok/s
+[baseline_rerun] 38/60 gsm8k-1231: 256 tok, 6.58s, 40.6 tok/s
+[baseline] 38/60 gsm8k-1231: 256 tok, 6.72s, 40.9 tok/s
+[baseline_rerun] 39/60 gsm8k-1261: 256 tok, 6.64s, 40.8 tok/s
+[baseline] 39/60 gsm8k-1261: 256 tok, 6.49s, 41.7 tok/s
+[spec_draft] 39/60 gsm8k-1261: 256 tok, 5.56s, 50.2 tok/s
+[baseline] 40/60 gsm8k-1276: 166 tok, 4.22s, 41.7 tok/s
+[spec_draft] 40/60 gsm8k-1276: 167 tok, 3.41s, 53.9 tok/s
+[baseline_rerun] 40/60 gsm8k-1276: 166 tok, 4.43s, 41.2 tok/s
+[spec_draft] 41/60 humaneval-1: 169 tok, 3.96s, 50.2 tok/s
+[baseline_rerun] 41/60 humaneval-1: 169 tok, 4.48s, 40.7 tok/s
+[baseline] 41/60 humaneval-1: 169 tok, 4.65s, 39.0 tok/s
+[baseline_rerun] 42/60 humaneval-4: 166 tok, 4.38s, 41.1 tok/s
+[baseline] 42/60 humaneval-4: 166 tok, 4.37s, 41.0 tok/s
+[spec_draft] 42/60 humaneval-4: 166 tok, 3.36s, 55.0 tok/s
+[baseline] 43/60 humaneval-13: 90 tok, 2.45s, 41.5 tok/s
+[spec_draft] 43/60 humaneval-13: 90 tok, 1.78s, 60.1 tok/s
+[baseline_rerun] 43/60 humaneval-13: 90 tok, 2.60s, 39.9 tok/s
+[spec_draft] 44/60 humaneval-18: 147 tok, 2.98s, 55.7 tok/s
+[baseline_rerun] 44/60 humaneval-18: 144 tok, 4.03s, 39.4 tok/s
+[baseline] 44/60 humaneval-18: 144 tok, 4.30s, 37.5 tok/s
+[baseline_rerun] 45/60 humaneval-19: 186 tok, 5.13s, 39.5 tok/s
+[baseline] 45/60 humaneval-19: 227 tok, 6.01s, 39.9 tok/s
+[spec_draft] 45/60 humaneval-19: 227 tok, 5.34s, 47.0 tok/s
+[baseline] 46/60 humaneval-36: 63 tok, 2.19s, 34.2 tok/s
+[spec_draft] 46/60 humaneval-36: 63 tok, 1.72s, 47.8 tok/s
+[baseline_rerun] 46/60 humaneval-36: 63 tok, 1.98s, 39.3 tok/s
+[spec_draft] 47/60 humaneval-41: 183 tok, 4.43s, 46.4 tok/s
+[baseline_rerun] 47/60 humaneval-41: 183 tok, 5.05s, 39.9 tok/s
+[baseline] 47/60 humaneval-41: 183 tok, 5.54s, 35.8 tok/s
+[baseline_rerun] 48/60 humaneval-42: 124 tok, 3.66s, 39.5 tok/s
+[baseline] 48/60 humaneval-42: 124 tok, 3.58s, 38.7 tok/s
+[spec_draft] 48/60 humaneval-42: 124 tok, 2.62s, 56.8 tok/s
+[baseline] 49/60 humaneval-51: 147 tok, 4.71s, 34.2 tok/s
+[spec_draft] 49/60 humaneval-51: 147 tok, 3.01s, 58.1 tok/s
+[baseline_rerun] 49/60 humaneval-51: 147 tok, 4.48s, 37.2 tok/s
+[spec_draft] 50/60 humaneval-63: 231 tok, 4.64s, 56.1 tok/s
+[baseline_rerun] 50/60 humaneval-63: 231 tok, 6.24s, 39.8 tok/s
+[baseline] 50/60 humaneval-63: 231 tok, 6.10s, 41.3 tok/s
+[baseline_rerun] 51/60 humaneval-68: 256 tok, 7.33s, 39.0 tok/s
+[baseline] 51/60 humaneval-68: 256 tok, 7.07s, 40.2 tok/s
+[spec_draft] 51/60 humaneval-68: 256 tok, 5.61s, 56.8 tok/s
+[baseline] 52/60 humaneval-85: 99 tok, 2.65s, 41.6 tok/s
+[spec_draft] 52/60 humaneval-85: 99 tok, 2.02s, 56.0 tok/s
+[baseline_rerun] 52/60 humaneval-85: 101 tok, 2.82s, 39.8 tok/s
+[spec_draft] 53/60 humaneval-90: 43 tok, 1.50s, 36.7 tok/s
+[baseline_rerun] 53/60 humaneval-90: 43 tok, 1.41s, 40.0 tok/s
+[baseline] 53/60 humaneval-90: 43 tok, 1.38s, 41.4 tok/s
+[baseline_rerun] 54/60 humaneval-96: 137 tok, 3.84s, 40.2 tok/s
+[baseline] 54/60 humaneval-96: 137 tok, 3.72s, 41.6 tok/s
+[spec_draft] 54/60 humaneval-96: 137 tok, 3.01s, 52.7 tok/s
+[baseline] 55/60 humaneval-116: 256 tok, 6.99s, 40.2 tok/s
+[spec_draft] 55/60 humaneval-116: 247 tok, 5.49s, 49.0 tok/s
+[baseline_rerun] 55/60 humaneval-116: 216 tok, 6.02s, 39.4 tok/s
+[spec_draft] 56/60 humaneval-121: 163 tok, 3.40s, 53.5 tok/s
+[baseline_rerun] 56/60 humaneval-121: 163 tok, 4.51s, 39.2 tok/s
+[baseline] 56/60 humaneval-121: 163 tok, 4.49s, 40.2 tok/s
+[baseline_rerun] 57/60 humaneval-127: 132 tok, 4.13s, 37.1 tok/s
+[baseline] 57/60 humaneval-127: 132 tok, 4.06s, 38.0 tok/s
+[spec_draft] 57/60 humaneval-127: 137 tok, 3.78s, 44.2 tok/s
+[baseline] 58/60 humaneval-130: 256 tok, 6.85s, 40.7 tok/s
+[spec_draft] 58/60 humaneval-130: 256 tok, 4.66s, 62.3 tok/s
+[baseline_rerun] 58/60 humaneval-130: 256 tok, 7.27s, 38.8 tok/s
+[spec_draft] 59/60 humaneval-135: 44 tok, 1.65s, 38.4 tok/s
+[baseline_rerun] 59/60 humaneval-135: 44 tok, 1.41s, 40.7 tok/s
+[baseline] 59/60 humaneval-135: 44 tok, 1.37s, 41.7 tok/s
+[baseline_rerun] 60/60 humaneval-150: 132 tok, 3.77s, 38.4 tok/s
+[baseline] 60/60 humaneval-150: 132 tok, 3.69s, 39.2 tok/s
+[spec_draft] 60/60 humaneval-150: 136 tok, 2.84s, 54.6 tok/s
+raw results in results/cpu_main_interleaved
+# Results: cpu_main_interleaved
+
+- Hardware: Intel(R) Xeon(R) Processor, 8 threads visible, 15.6 GiB RAM, GPU: none
+- llama.cpp commit: `2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737`; threads: 6; extra server args: none
+- Eval: 60 prompts from `data/eval_set.jsonl` (sha256 `fcb722fa00f413b0…`), greedy, seed 1234, max_tokens 256
+- Started (UTC): 2026-12-06T08:35:43+00:00; load avg before [1.0537109375, 3.61181640625, 5.49658203125], after [8.45654296875, 7.5341796875, 6.81591796875]
+
+| config | target | draft | decode tok/s | e2e tok/s | speedup (decode / e2e) | p50 latency (ms) | p99 latency (ms) | draft acceptance | exact match vs baseline | GSM8K acc |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| baseline | qwen2.5-1.5b-instruct-q8_0.gguf | - | 39.6 | 36.4 | 1.00x / 1.00x | 5589 | 9164 | n/a | 100.0% | 60.0% (n=40) |
+| spec_draft | qwen2.5-1.5b-instruct-q8_0.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 48.4 | 42.7 | 1.22x / 1.17x | 4619 | 8915 | 71.9% | 41.7% | 57.5% (n=40) |
+| baseline_rerun | qwen2.5-1.5b-instruct-q8_0.gguf | - | 37.5 | 34.7 | 0.95x / 0.95x | 5430 | 12563 | n/a | 43.3% | 57.5% (n=40) |
+
+decode tok/s = sum(generated tokens) / sum(server decode time); e2e tok/s = sum(completion tokens) / sum(client wall time incl. prompt processing + HTTP).
+Latency = client wall time per request (non-streaming). p99 over this few requests is close to the max; treat it as a tail indicator only.
+
+- `spec_draft` outputs differing from baseline (35): gsm8k-0015, gsm8k-0029, gsm8k-0035, gsm8k-0063, gsm8k-0094, gsm8k-0129, gsm8k-0132, gsm8k-0171, gsm8k-0185, gsm8k-0201, gsm8k-0234, gsm8k-0304, gsm8k-0484, gsm8k-0552, gsm8k-0619, gsm8k-0726, gsm8k-0902, gsm8k-0949, gsm8k-0954, gsm8k-0985, gsm8k-0991, gsm8k-0996, gsm8k-1030, gsm8k-1054, gsm8k-1108, gsm8k-1185, gsm8k-1192, gsm8k-1261, gsm8k-1276, humaneval-4, humaneval-18, humaneval-63, humaneval-116, humaneval-127, humaneval-150; mean prefix agreement 0.605
+- `baseline_rerun` outputs differing from baseline (34): gsm8k-0015, gsm8k-0029, gsm8k-0032, gsm8k-0035, gsm8k-0063, gsm8k-0094, gsm8k-0129, gsm8k-0171, gsm8k-0185, gsm8k-0186, gsm8k-0201, gsm8k-0234, gsm8k-0239, gsm8k-0304, gsm8k-0374, gsm8k-0484, gsm8k-0619, gsm8k-0726, gsm8k-0902, gsm8k-0985, gsm8k-0991, gsm8k-0996, gsm8k-1030, gsm8k-1054, gsm8k-1108, gsm8k-1139, gsm8k-1185, gsm8k-1261, humaneval-4, humaneval-19, humaneval-42, humaneval-85, humaneval-116, humaneval-130; mean prefix agreement 0.630

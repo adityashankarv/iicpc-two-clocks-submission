@@ -1,0 +1,261 @@
+{
+  "started_utc": "2026-12-06T07:56:14+00:00",
+  "hardware": {
+    "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "nproc": 8,
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "mem_gib": 15.6,
+    "gpu": null
+  },
+  "load_avg_before": [
+    4.595703125,
+    5.064453125,
+    6.04345703125
+  ],
+  "llama_cpp_commit": "2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737",
+  "eval_file": "data/dev_set.jsonl",
+  "eval_sha256": "f7b43938313f9cfc269231440df84071065a25babf7b7db4d9bffcb674686cca",
+  "n_prompts": 10,
+  "max_tokens": 256,
+  "seed": 1234,
+  "threads": 6,
+  "warmup_requests": 2,
+  "extra_server_args": [],
+  "configs": [
+    {
+      "name": "base15_nr",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": null,
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt",
+        "--no-repack"
+      ],
+      "spec_args": []
+    },
+    {
+      "name": "base15_rp",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": null,
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": []
+    },
+    {
+      "name": "base3b_nr",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "draft": null,
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt",
+        "--no-repack"
+      ],
+      "spec_args": []
+    },
+    {
+      "name": "base3b_rp",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "draft": null,
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": []
+    },
+    {
+      "name": "spec15_nr_n16",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt",
+        "--no-repack"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "16",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "spec15_nr_n4",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt",
+        "--no-repack"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "4",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "spec15_nr_n8",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt",
+        "--no-repack"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "8",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "spec15_rp_n4",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "4",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "spec15_rp_n8",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "8",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "spec3b_nr_n8",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt",
+        "--no-repack"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "8",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    },
+    {
+      "name": "spec3b_rp_n8",
+      "description": "dev-set sweep",
+      "target": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+      "server_args": [
+        "-c",
+        "4096",
+        "-np",
+        "1",
+        "--no-cache-prompt"
+      ],
+      "spec_args": [
+        "--spec-type",
+        "draft-simple",
+        "--spec-draft-n-max",
+        "8",
+        "--spec-draft-n-min",
+        "0"
+      ]
+    }
+  ],
+  "models": {
+    "qwen2.5-0.5b-instruct-q8_0.gguf": "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e",
+    "qwen2.5-1.5b-instruct-q8_0.gguf": "d7efb072e7724d25048a4fda0a3e10b04bdef5d06b1403a1c93bd9f1240a63c8",
+    "qwen2.5-3b-instruct-q4_k_m.gguf": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+  },
+  "run_order": [
+    "base15_nr",
+    "base15_rp",
+    "base3b_nr",
+    "base3b_rp",
+    "spec15_nr_n16",
+    "spec15_nr_n4",
+    "spec15_nr_n8",
+    "spec15_rp_n4",
+    "spec15_rp_n8",
+    "spec3b_nr_n8",
+    "spec3b_rp_n8"
+  ],
+  "mode": "sequential",
+  "load_avg_after": [
+    7.97021484375,
+    7.50927734375,
+    7.04052734375
+  ],
+  "finished_utc": "2026-12-06T08:30:56+00:00"
+}

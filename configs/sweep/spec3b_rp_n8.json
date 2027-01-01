@@ -1,0 +1,21 @@
+{
+  "name": "spec3b_rp_n8",
+  "description": "dev-set sweep",
+  "target": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "draft": "qwen2.5-0.5b-instruct-q8_0.gguf",
+  "server_args": [
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--no-cache-prompt"
+  ],
+  "spec_args": [
+    "--spec-type",
+    "draft-simple",
+    "--spec-draft-n-max",
+    "8",
+    "--spec-draft-n-min",
+    "0"
+  ]
+}

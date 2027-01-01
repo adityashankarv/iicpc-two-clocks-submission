@@ -1,0 +1,7 @@
+workload,variant,exact_min,makespan_ms_median,ttft_p95_ms_median,gap_p95_ms_median,peak_allocated_mib_median,trial_values_primary
+burst,baseline,1.0,11604.7,8265.7,,3144.5205078125,8265.7;8252.6;8336.7
+burst,optimized,1.0,6753.5,3644.7,,3165.01123046875,3761.8;3479.8;3644.7
+burst,ablation,1.0,9767.8,6575.1,,3144.53076171875,6019.3;6575.1;6612.2
+pressure,baseline,1.0,13184.0,11821.6,386.4,3161.4462890625,368.2;386.4;420.3
+pressure,optimized,1.0,10443.9,9467.3,236.8,3241.09326171875,264.5;236.8;187.6
+pressure,ablation,1.0,11675.0,10043.7,280.8,3259.85107421875,280.8;267.9;290.7

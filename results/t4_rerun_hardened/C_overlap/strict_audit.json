@@ -1,0 +1,248 @@
+{
+  "recorded_environment": {
+    "attn_implementation": "sdpa",
+    "cpu": "x86_64",
+    "device": "cuda",
+    "dtype": "float16",
+    "gpu": "Tesla T4",
+    "host": "43324f79c4a6",
+    "measured_at": "2026-12-25T12:04:13+0000",
+    "official": true,
+    "target": "Qwen/Qwen2.5-1.5B",
+    "target_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+    "torch": "2.12.0+cu126",
+    "torch_threads": 1,
+    "transformers": "5.15.1"
+  },
+  "scope": "Stored practice evidence only; no model rerun or judged result",
+  "sha256_inputs": {
+    "data/public-inputs.json": "ea026d4ba29da159beeea26b19eca70e92e01fba326f3819cf36811033354f25",
+    "results/t4_rerun_hardened/C_overlap/practice.json": "83cbf415c849dd71f6dbe763870f71e54b2983892b0f79edacd0b673e40d2a04",
+    "results/t4_rerun_hardened/C_overlap/practice_counters.json": "a3f1a6a4df371478c024f2b31b607dae6e8dc9bdd7e91161ae0a113f84808cd0",
+    "results/t4_rerun_hardened/oracle_t4_fp16.json": "7dda6cef13ad1bceb34a9fafb63d2b455fd786adbd04a4a6e3b58d0107a35c4e"
+  },
+  "verified_trials": 18,
+  "workloads": {
+    "burst": {
+      "guards": {
+        "exact": true,
+        "makespan": true
+      },
+      "primary": "ttft_p95_ms",
+      "projected_practice_points": 19.27630840944728,
+      "speedup": 1.927630840944728,
+      "variants": {
+        "ablation": {
+          "decode_forwards": 276,
+          "decode_tokens": 276,
+          "exact_fraction_min": 1.0,
+          "makespan_ms": 10499.381987000106,
+          "peak_allocated_mib": 3201.21435546875,
+          "trials": [
+            {
+              "decode_forwards": 276,
+              "decode_tokens": 276,
+              "makespan_ms": 10487.605346000237,
+              "peak_allocated_mib": 3193.08935546875,
+              "ttft_p95_ms": 7079.359832999908
+            },
+            {
+              "decode_forwards": 276,
+              "decode_tokens": 276,
+              "makespan_ms": 10499.381987000106,
+              "peak_allocated_mib": 3201.21435546875,
+              "ttft_p95_ms": 7061.46798800024
+            },
+            {
+              "decode_forwards": 276,
+              "decode_tokens": 276,
+              "makespan_ms": 10500.431630000094,
+              "peak_allocated_mib": 3209.33935546875,
+              "ttft_p95_ms": 6413.717101999973
+            }
+          ],
+          "ttft_p95_ms": 7061.46798800024
+        },
+        "baseline": {
+          "decode_forwards": 276,
+          "decode_tokens": 276,
+          "exact_fraction_min": 1.0,
+          "makespan_ms": 11867.370638000011,
+          "peak_allocated_mib": 3144.5205078125,
+          "trials": [
+            {
+              "decode_forwards": 276,
+              "decode_tokens": 276,
+              "makespan_ms": 11845.354101999874,
+              "peak_allocated_mib": 3144.5205078125,
+              "ttft_p95_ms": 8499.977933999853
+            },
+            {
+              "decode_forwards": 276,
+              "decode_tokens": 276,
+              "makespan_ms": 11928.42058899987,
+              "peak_allocated_mib": 3144.5205078125,
+              "ttft_p95_ms": 8546.265650000132
+            },
+            {
+              "decode_forwards": 276,
+              "decode_tokens": 276,
+              "makespan_ms": 11867.370638000011,
+              "peak_allocated_mib": 3144.5205078125,
+              "ttft_p95_ms": 8439.05470200003
+            }
+          ],
+          "ttft_p95_ms": 8499.977933999853
+        },
+        "optimized": {
+          "decode_forwards": 141,
+          "decode_tokens": 276,
+          "exact_fraction_min": 1.0,
+          "makespan_ms": 8067.114861000391,
+          "peak_allocated_mib": 3168.71435546875,
+          "trials": [
+            {
+              "decode_forwards": 141,
+              "decode_tokens": 276,
+              "makespan_ms": 8067.114861000391,
+              "peak_allocated_mib": 3160.58935546875,
+              "ttft_p95_ms": 5096.090226000124
+            },
+            {
+              "decode_forwards": 141,
+              "decode_tokens": 276,
+              "makespan_ms": 8109.528500000124,
+              "peak_allocated_mib": 3168.71435546875,
+              "ttft_p95_ms": 4409.546555000143
+            },
+            {
+              "decode_forwards": 141,
+              "decode_tokens": 276,
+              "makespan_ms": 7256.424439000057,
+              "peak_allocated_mib": 3176.83935546875,
+              "ttft_p95_ms": 4392.1457660001215
+            }
+          ],
+          "ttft_p95_ms": 4409.546555000143
+        }
+      }
+    },
+    "pressure": {
+      "guards": {
+        "exact": true,
+        "makespan": true,
+        "ttft": true
+      },
+      "primary": "gap_p95_ms",
+      "projected_practice_points": 1.839116506220112,
+      "speedup": 0.1839116506220112,
+      "variants": {
+        "ablation": {
+          "decode_forwards": 308,
+          "decode_tokens": 308,
+          "exact_fraction_min": 1.0,
+          "gap_p95_ms": 409.1235930000039,
+          "makespan_ms": 12435.598277000281,
+          "peak_allocated_mib": 3381.53466796875,
+          "trials": [
+            {
+              "decode_forwards": 308,
+              "decode_tokens": 308,
+              "gap_p95_ms": 396.20037800023056,
+              "makespan_ms": 12498.72333400026,
+              "peak_allocated_mib": 3373.40966796875,
+              "ttft_p95_ms": 10980.169566000168
+            },
+            {
+              "decode_forwards": 308,
+              "decode_tokens": 308,
+              "gap_p95_ms": 409.1235930000039,
+              "makespan_ms": 12435.598277000281,
+              "peak_allocated_mib": 3381.53466796875,
+              "ttft_p95_ms": 10886.624028999759
+            },
+            {
+              "decode_forwards": 308,
+              "decode_tokens": 308,
+              "gap_p95_ms": 426.65384500014625,
+              "makespan_ms": 12415.804347000176,
+              "peak_allocated_mib": 3389.65966796875,
+              "ttft_p95_ms": 10874.605490000104
+            }
+          ],
+          "ttft_p95_ms": 10886.624028999759
+        },
+        "baseline": {
+          "decode_forwards": 308,
+          "decode_tokens": 308,
+          "exact_fraction_min": 1.0,
+          "gap_p95_ms": 415.7767819997389,
+          "makespan_ms": 13913.272862000213,
+          "peak_allocated_mib": 3226.4462890625,
+          "trials": [
+            {
+              "decode_forwards": 308,
+              "decode_tokens": 308,
+              "gap_p95_ms": 415.2821849997963,
+              "makespan_ms": 14016.946630999882,
+              "peak_allocated_mib": 3226.4462890625,
+              "ttft_p95_ms": 12601.654275000183
+            },
+            {
+              "decode_forwards": 308,
+              "decode_tokens": 308,
+              "gap_p95_ms": 415.7767819997389,
+              "makespan_ms": 13913.272862000213,
+              "peak_allocated_mib": 3226.4462890625,
+              "ttft_p95_ms": 12506.046442000152
+            },
+            {
+              "decode_forwards": 308,
+              "decode_tokens": 308,
+              "gap_p95_ms": 449.8314370002845,
+              "makespan_ms": 13697.016498999801,
+              "peak_allocated_mib": 3226.4462890625,
+              "ttft_p95_ms": 12299.259805000329
+            }
+          ],
+          "ttft_p95_ms": 12506.046442000152
+        },
+        "optimized": {
+          "decode_forwards": 246,
+          "decode_tokens": 308,
+          "exact_fraction_min": 1.0,
+          "gap_p95_ms": 2260.7419410001057,
+          "makespan_ms": 12592.560609999964,
+          "peak_allocated_mib": 3349.03466796875,
+          "trials": [
+            {
+              "decode_forwards": 246,
+              "decode_tokens": 308,
+              "gap_p95_ms": 2143.942256000173,
+              "makespan_ms": 12497.061011999904,
+              "peak_allocated_mib": 3340.90966796875,
+              "ttft_p95_ms": 11399.991613999955
+            },
+            {
+              "decode_forwards": 246,
+              "decode_tokens": 308,
+              "gap_p95_ms": 2260.7419410001057,
+              "makespan_ms": 12592.560609999964,
+              "peak_allocated_mib": 3349.03466796875,
+              "ttft_p95_ms": 11469.038319999836
+            },
+            {
+              "decode_forwards": 246,
+              "decode_tokens": 308,
+              "gap_p95_ms": 2276.682823000101,
+              "makespan_ms": 12598.459725999874,
+              "peak_allocated_mib": 3357.15966796875,
+              "ttft_p95_ms": 11500.098872000162
+            }
+          ],
+          "ttft_p95_ms": 11469.038319999836
+        }
+      }
+    }
+  }
+}

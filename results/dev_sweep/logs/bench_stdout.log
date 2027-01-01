@@ -1,0 +1,156 @@
+[base15_nr] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -c 4096 -np 1 --no-cache-prompt --no-repack
+[base15_nr] 1/10 dev-gsm8k-0059: 144 tok, 6.74s, 22.9 tok/s
+[base15_nr] 2/10 dev-gsm8k-0164: 168 tok, 7.95s, 23.0 tok/s
+[base15_nr] 3/10 dev-gsm8k-0313: 256 tok, 11.63s, 23.2 tok/s
+[base15_nr] 4/10 dev-gsm8k-0459: 256 tok, 11.68s, 23.9 tok/s
+[base15_nr] 5/10 dev-gsm8k-0734: 240 tok, 12.06s, 20.9 tok/s
+[base15_nr] 6/10 dev-gsm8k-1176: 256 tok, 12.47s, 22.3 tok/s
+[base15_nr] 7/10 dev-humaneval-33: 256 tok, 11.60s, 23.9 tok/s
+[base15_nr] 8/10 dev-humaneval-44: 164 tok, 7.88s, 22.9 tok/s
+[base15_nr] 9/10 dev-humaneval-91: 171 tok, 8.10s, 23.6 tok/s
+[base15_nr] 10/10 dev-humaneval-155: 143 tok, 6.66s, 23.5 tok/s
+[base15_rp] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -c 4096 -np 1 --no-cache-prompt
+[base15_rp] 1/10 dev-gsm8k-0059: 144 tok, 3.16s, 48.1 tok/s
+[base15_rp] 2/10 dev-gsm8k-0164: 221 tok, 4.82s, 48.1 tok/s
+[base15_rp] 3/10 dev-gsm8k-0313: 256 tok, 6.02s, 44.3 tok/s
+[base15_rp] 4/10 dev-gsm8k-0459: 256 tok, 6.31s, 44.5 tok/s
+[base15_rp] 5/10 dev-gsm8k-0734: 117 tok, 2.82s, 45.7 tok/s
+[base15_rp] 6/10 dev-gsm8k-1176: 256 tok, 6.15s, 44.5 tok/s
+[base15_rp] 7/10 dev-humaneval-33: 256 tok, 6.14s, 44.7 tok/s
+[base15_rp] 8/10 dev-humaneval-44: 164 tok, 4.20s, 42.0 tok/s
+[base15_rp] 9/10 dev-humaneval-91: 171 tok, 4.19s, 44.0 tok/s
+[base15_rp] 10/10 dev-humaneval-155: 143 tok, 3.34s, 46.3 tok/s
+[base3b_nr] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-3b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -c 4096 -np 1 --no-cache-prompt --no-repack
+[base3b_nr] 1/10 dev-gsm8k-0059: 199 tok, 12.01s, 17.2 tok/s
+[base3b_nr] 2/10 dev-gsm8k-0164: 256 tok, 15.36s, 17.4 tok/s
+[base3b_nr] 3/10 dev-gsm8k-0313: 256 tok, 15.04s, 17.7 tok/s
+[base3b_nr] 4/10 dev-gsm8k-0459: 256 tok, 15.70s, 17.3 tok/s
+[base3b_nr] 5/10 dev-gsm8k-0734: 256 tok, 14.95s, 17.9 tok/s
+[base3b_nr] 6/10 dev-gsm8k-1176: 256 tok, 15.58s, 17.4 tok/s
+[base3b_nr] 7/10 dev-humaneval-33: 243 tok, 15.47s, 16.7 tok/s
+[base3b_nr] 8/10 dev-humaneval-44: 137 tok, 8.40s, 17.7 tok/s
+[base3b_nr] 9/10 dev-humaneval-91: 152 tok, 9.22s, 17.8 tok/s
+[base3b_nr] 10/10 dev-humaneval-155: 116 tok, 6.87s, 18.4 tok/s
+[base3b_rp] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-3b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -c 4096 -np 1 --no-cache-prompt
+[base3b_rp] 1/10 dev-gsm8k-0059: 201 tok, 11.36s, 18.3 tok/s
+[base3b_rp] 2/10 dev-gsm8k-0164: 195 tok, 11.78s, 17.3 tok/s
+[base3b_rp] 3/10 dev-gsm8k-0313: 256 tok, 15.54s, 17.1 tok/s
+[base3b_rp] 4/10 dev-gsm8k-0459: 256 tok, 15.33s, 17.7 tok/s
+[base3b_rp] 5/10 dev-gsm8k-0734: 256 tok, 32.05s, 8.1 tok/s
+[base3b_rp] 6/10 dev-gsm8k-1176: 256 tok, 24.00s, 11.3 tok/s
+[base3b_rp] 7/10 dev-humaneval-33: 243 tok, 18.85s, 13.7 tok/s
+[base3b_rp] 8/10 dev-humaneval-44: 137 tok, 15.71s, 9.2 tok/s
+[base3b_rp] 9/10 dev-humaneval-91: 152 tok, 20.37s, 7.9 tok/s
+[base3b_rp] 10/10 dev-humaneval-155: 116 tok, 8.32s, 15.1 tok/s
+[spec15_nr_n16] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 16 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt --no-repack
+[spec15_nr_n16] 1/10 dev-gsm8k-0059: 144 tok, 9.81s, 15.9 tok/s
+[spec15_nr_n16] 2/10 dev-gsm8k-0164: 158 tok, 14.53s, 11.6 tok/s
+[spec15_nr_n16] 3/10 dev-gsm8k-0313: 256 tok, 15.88s, 17.1 tok/s
+[spec15_nr_n16] 4/10 dev-gsm8k-0459: 256 tok, 12.78s, 22.4 tok/s
+[spec15_nr_n16] 5/10 dev-gsm8k-0734: 240 tok, 17.37s, 14.7 tok/s
+[spec15_nr_n16] 6/10 dev-gsm8k-1176: 256 tok, 14.27s, 19.8 tok/s
+[spec15_nr_n16] 7/10 dev-humaneval-33: 256 tok, 12.43s, 23.4 tok/s
+[spec15_nr_n16] 8/10 dev-humaneval-44: 164 tok, 7.61s, 24.7 tok/s
+[spec15_nr_n16] 9/10 dev-humaneval-91: 171 tok, 8.70s, 22.1 tok/s
+[spec15_nr_n16] 10/10 dev-humaneval-155: 143 tok, 5.99s, 27.4 tok/s
+[spec15_nr_n4] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 4 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt --no-repack
+[spec15_nr_n4] 1/10 dev-gsm8k-0059: 144 tok, 7.58s, 20.7 tok/s
+[spec15_nr_n4] 2/10 dev-gsm8k-0164: 158 tok, 11.26s, 16.8 tok/s
+[spec15_nr_n4] 3/10 dev-gsm8k-0313: 256 tok, 13.08s, 21.0 tok/s
+[spec15_nr_n4] 4/10 dev-gsm8k-0459: 256 tok, 11.09s, 26.2 tok/s
+[spec15_nr_n4] 5/10 dev-gsm8k-0734: 240 tok, 11.25s, 23.2 tok/s
+[spec15_nr_n4] 6/10 dev-gsm8k-1176: 256 tok, 40.28s, 6.6 tok/s
+[spec15_nr_n4] 7/10 dev-humaneval-33: 256 tok, 17.07s, 16.7 tok/s
+[spec15_nr_n4] 8/10 dev-humaneval-44: 164 tok, 10.28s, 18.6 tok/s
+[spec15_nr_n4] 9/10 dev-humaneval-91: 171 tok, 10.77s, 17.8 tok/s
+[spec15_nr_n4] 10/10 dev-humaneval-155: 143 tok, 6.77s, 24.6 tok/s
+[spec15_nr_n8] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 8 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt --no-repack
+[spec15_nr_n8] 1/10 dev-gsm8k-0059: 144 tok, 6.87s, 23.0 tok/s
+[spec15_nr_n8] 2/10 dev-gsm8k-0164: 158 tok, 11.22s, 15.4 tok/s
+[spec15_nr_n8] 3/10 dev-gsm8k-0313: 256 tok, 13.78s, 20.0 tok/s
+[spec15_nr_n8] 4/10 dev-gsm8k-0459: 256 tok, 12.19s, 24.1 tok/s
+[spec15_nr_n8] 5/10 dev-gsm8k-0734: 240 tok, 13.93s, 18.5 tok/s
+[spec15_nr_n8] 6/10 dev-gsm8k-1176: 256 tok, 11.98s, 24.4 tok/s
+[spec15_nr_n8] 7/10 dev-humaneval-33: 256 tok, 10.93s, 26.7 tok/s
+[spec15_nr_n8] 8/10 dev-humaneval-44: 164 tok, 7.54s, 25.3 tok/s
+[spec15_nr_n8] 9/10 dev-humaneval-91: 171 tok, 8.00s, 24.3 tok/s
+[spec15_nr_n8] 10/10 dev-humaneval-155: 143 tok, 6.40s, 25.4 tok/s
+[spec15_rp_n4] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 4 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt
+[spec15_rp_n4] 1/10 dev-gsm8k-0059: 144 tok, 4.01s, 38.2 tok/s
+[spec15_rp_n4] 2/10 dev-gsm8k-0164: 168 tok, 4.95s, 36.8 tok/s
+[spec15_rp_n4] 3/10 dev-gsm8k-0313: 256 tok, 6.71s, 40.0 tok/s
+[spec15_rp_n4] 4/10 dev-gsm8k-0459: 256 tok, 6.15s, 45.6 tok/s
+[spec15_rp_n4] 5/10 dev-gsm8k-0734: 117 tok, 3.92s, 32.6 tok/s
+[spec15_rp_n4] 6/10 dev-gsm8k-1176: 256 tok, 7.78s, 35.3 tok/s
+[spec15_rp_n4] 7/10 dev-humaneval-33: 256 tok, 6.24s, 44.9 tok/s
+[spec15_rp_n4] 8/10 dev-humaneval-44: 164 tok, 4.29s, 42.0 tok/s
+[spec15_rp_n4] 9/10 dev-humaneval-91: 171 tok, 4.64s, 40.3 tok/s
+[spec15_rp_n4] 10/10 dev-humaneval-155: 143 tok, 3.29s, 48.2 tok/s
+[spec15_rp_n8] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-1.5b-instruct-q8_0.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 8 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt
+[spec15_rp_n8] 1/10 dev-gsm8k-0059: 144 tok, 2.75s, 56.4 tok/s
+[spec15_rp_n8] 2/10 dev-gsm8k-0164: 168 tok, 4.58s, 38.9 tok/s
+[spec15_rp_n8] 3/10 dev-gsm8k-0313: 256 tok, 6.13s, 43.9 tok/s
+[spec15_rp_n8] 4/10 dev-gsm8k-0459: 256 tok, 4.86s, 58.2 tok/s
+[spec15_rp_n8] 5/10 dev-gsm8k-0734: 117 tok, 3.25s, 39.1 tok/s
+[spec15_rp_n8] 6/10 dev-gsm8k-1176: 256 tok, 7.00s, 39.3 tok/s
+[spec15_rp_n8] 7/10 dev-humaneval-33: 256 tok, 5.13s, 54.1 tok/s
+[spec15_rp_n8] 8/10 dev-humaneval-44: 164 tok, 3.19s, 57.2 tok/s
+[spec15_rp_n8] 9/10 dev-humaneval-91: 171 tok, 3.41s, 55.4 tok/s
+[spec15_rp_n8] 10/10 dev-humaneval-155: 143 tok, 2.78s, 56.8 tok/s
+[spec3b_nr_n8] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-3b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 8 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt --no-repack
+[spec3b_nr_n8] 1/10 dev-gsm8k-0059: 201 tok, 11.89s, 17.8 tok/s
+[spec3b_nr_n8] 2/10 dev-gsm8k-0164: 190 tok, 12.27s, 16.5 tok/s
+[spec3b_nr_n8] 3/10 dev-gsm8k-0313: 256 tok, 13.54s, 20.0 tok/s
+[spec3b_nr_n8] 4/10 dev-gsm8k-0459: 256 tok, 14.17s, 19.7 tok/s
+[spec3b_nr_n8] 5/10 dev-gsm8k-0734: 256 tok, 14.14s, 19.2 tok/s
+[spec3b_nr_n8] 6/10 dev-gsm8k-1176: 256 tok, 24.30s, 11.1 tok/s
+[spec3b_nr_n8] 7/10 dev-humaneval-33: 243 tok, 11.95s, 22.7 tok/s
+[spec3b_nr_n8] 8/10 dev-humaneval-44: 137 tok, 6.34s, 24.9 tok/s
+[spec3b_nr_n8] 9/10 dev-humaneval-91: 152 tok, 8.33s, 20.6 tok/s
+[spec3b_nr_n8] 10/10 dev-humaneval-155: 116 tok, 6.33s, 20.8 tok/s
+[spec3b_rp_n8] starting: /workspace/iicpc-winter-ai-hackathon/third_party/llama.cpp/build/bin/llama-server -m /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-3b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 18080 -t 6 -tb 6 -md /workspace/iicpc-winter-ai-hackathon/models/qwen2.5-0.5b-instruct-q8_0.gguf -td 6 -tbd 6 --spec-type draft-simple --spec-draft-n-max 8 --spec-draft-n-min 0 -c 4096 -np 1 --no-cache-prompt
+[spec3b_rp_n8] 1/10 dev-gsm8k-0059: 213 tok, 8.70s, 25.8 tok/s
+[spec3b_rp_n8] 2/10 dev-gsm8k-0164: 214 tok, 9.41s, 24.6 tok/s
+[spec3b_rp_n8] 3/10 dev-gsm8k-0313: 256 tok, 8.74s, 31.4 tok/s
+[spec3b_rp_n8] 4/10 dev-gsm8k-0459: 256 tok, 9.30s, 30.4 tok/s
+[spec3b_rp_n8] 5/10 dev-gsm8k-0734: 256 tok, 9.19s, 29.9 tok/s
+[spec3b_rp_n8] 6/10 dev-gsm8k-1176: 256 tok, 26.77s, 9.9 tok/s
+[spec3b_rp_n8] 7/10 dev-humaneval-33: 244 tok, 9.85s, 28.3 tok/s
+[spec3b_rp_n8] 8/10 dev-humaneval-44: 137 tok, 5.01s, 32.4 tok/s
+[spec3b_rp_n8] 9/10 dev-humaneval-91: 156 tok, 5.81s, 31.5 tok/s
+[spec3b_rp_n8] 10/10 dev-humaneval-155: 116 tok, 4.71s, 28.7 tok/s
+raw results in results/dev_sweep
+# Results: dev_sweep
+
+- Hardware: Intel(R) Xeon(R) Processor, 8 threads visible, 15.6 GiB RAM, GPU: none
+- llama.cpp commit: `2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737`; threads: 6; extra server args: none
+- Eval: 10 prompts from `data/dev_set.jsonl` (sha256 `f7b43938313f9cfc…`), greedy, seed 1234, max_tokens 256
+- Started (UTC): 2026-12-06T07:56:14+00:00; load avg before [4.595703125, 5.064453125, 6.04345703125], after [7.97021484375, 7.50927734375, 7.04052734375]
+
+| config | target | draft | decode tok/s | e2e tok/s | speedup (decode / e2e) | p50 latency (ms) | p99 latency (ms) | draft acceptance | exact match vs baseline | GSM8K acc |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| base15_nr | qwen2.5-1.5b-instruct-q8_0.gguf | - | 23.0 | 21.2 | 1.00x / 1.00x | 9851 | 12430 | n/a | 100.0% | 66.7% (n=6) |
+| base15_rp | qwen2.5-1.5b-instruct-q8_0.gguf | - | 45.1 | 42.1 | 1.96x / 1.98x | 4511 | 6296 | n/a | 30.0% | 50.0% (n=6) |
+| base3b_nr | qwen2.5-3b-instruct-q4_k_m.gguf | - | 17.5 | 16.5 | 0.76x / 0.78x | 14995 | 15690 | n/a | 0.0% | 16.7% (n=6) |
+| base3b_rp | qwen2.5-3b-instruct-q4_k_m.gguf | - | 12.5 | 11.9 | 0.54x / 0.56x | 15622 | 31326 | n/a | 0.0% | 33.3% (n=6) |
+| spec15_nr_n16 | qwen2.5-1.5b-instruct-q8_0.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 18.8 | 17.1 | 0.82x / 0.81x | 12607 | 17234 | 55.7% | 70.0% | 66.7% (n=6) |
+| spec15_nr_n4 | qwen2.5-1.5b-instruct-q8_0.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 16.1 | 14.7 | 0.70x / 0.69x | 11172 | 38189 | 82.4% | 70.0% | 66.7% (n=6) |
+| spec15_nr_n8 | qwen2.5-1.5b-instruct-q8_0.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 22.2 | 19.9 | 0.97x / 0.94x | 11077 | 13918 | 71.8% | 70.0% | 66.7% (n=6) |
+| spec15_rp_n4 | qwen2.5-1.5b-instruct-q8_0.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 40.2 | 37.1 | 1.75x / 1.75x | 4796 | 7687 | 80.9% | 40.0% | 66.7% (n=6) |
+| spec15_rp_n8 | qwen2.5-1.5b-instruct-q8_0.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 48.5 | 44.8 | 2.11x / 2.11x | 3995 | 6919 | 69.5% | 80.0% | 66.7% (n=6) |
+| spec3b_nr_n8 | qwen2.5-3b-instruct-q4_k_m.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 18.0 | 16.7 | 0.79x / 0.79x | 12112 | 23390 | 63.8% | 0.0% | 33.3% (n=6) |
+| spec3b_rp_n8 | qwen2.5-3b-instruct-q4_k_m.gguf | qwen2.5-0.5b-instruct-q8_0.gguf | 23.4 | 21.6 | 1.02x / 1.02x | 8966 | 25244 | 63.8% | 0.0% | 33.3% (n=6) |
+
+decode tok/s = sum(generated tokens) / sum(server decode time); e2e tok/s = sum(completion tokens) / sum(client wall time incl. prompt processing + HTTP).
+Latency = client wall time per request (non-streaming). p99 over this few requests is close to the max; treat it as a tail indicator only.
+
+- `base15_rp` outputs differing from baseline (7): dev-gsm8k-0059, dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-0734, dev-gsm8k-1176, dev-humaneval-33, dev-humaneval-91; mean prefix agreement 0.519
+- `base3b_nr` outputs differing from baseline (10): dev-gsm8k-0059, dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-0459, dev-gsm8k-0734, dev-gsm8k-1176, dev-humaneval-33, dev-humaneval-44, dev-humaneval-91, dev-humaneval-155; mean prefix agreement 0.058
+- `base3b_rp` outputs differing from baseline (10): dev-gsm8k-0059, dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-0459, dev-gsm8k-0734, dev-gsm8k-1176, dev-humaneval-33, dev-humaneval-44, dev-humaneval-91, dev-humaneval-155; mean prefix agreement 0.058
+- `spec15_nr_n16` outputs differing from baseline (3): dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-1176; mean prefix agreement 0.914
+- `spec15_nr_n4` outputs differing from baseline (3): dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-1176; mean prefix agreement 0.914
+- `spec15_nr_n8` outputs differing from baseline (3): dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-1176; mean prefix agreement 0.914
+- `spec15_rp_n4` outputs differing from baseline (6): dev-gsm8k-0059, dev-gsm8k-0313, dev-gsm8k-0734, dev-gsm8k-1176, dev-humaneval-33, dev-humaneval-91; mean prefix agreement 0.595
+- `spec15_rp_n8` outputs differing from baseline (2): dev-gsm8k-0734, dev-gsm8k-1176; mean prefix agreement 0.837
+- `spec3b_nr_n8` outputs differing from baseline (10): dev-gsm8k-0059, dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-0459, dev-gsm8k-0734, dev-gsm8k-1176, dev-humaneval-33, dev-humaneval-44, dev-humaneval-91, dev-humaneval-155; mean prefix agreement 0.058
+- `spec3b_rp_n8` outputs differing from baseline (10): dev-gsm8k-0059, dev-gsm8k-0164, dev-gsm8k-0313, dev-gsm8k-0459, dev-gsm8k-0734, dev-gsm8k-1176, dev-humaneval-33, dev-humaneval-44, dev-humaneval-91, dev-humaneval-155; mean prefix agreement 0.056

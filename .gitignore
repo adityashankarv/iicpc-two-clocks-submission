@@ -1,0 +1,26 @@
+# Large / rebuildable artefacts: never commit
+/models
+/third_party
+*.gguf
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+# Local planning notes
+/PLAN.md
+/RESEARCH.md
+/docs/PRIVATE_EVIDENCE_AUDIT.md
+/docs/STATUS.md
+/docs/SUBMISSION_CHECKLIST.md
+/docs/PAPER_PLAN.md
+# Scratch runs (smoke tests); real results go in results/<run_id>/
+results/smoke*/
+# Organiser correspondence (not part of the submission)
+/official/
+
+# Organiser kit files and traces generated from them; supply locally (see README)
+/data/adapter-canary.json
+/data/public-inputs.json
+/data/public-oracle.json
+/data/public-workloads.json
+/results/**/traces.json

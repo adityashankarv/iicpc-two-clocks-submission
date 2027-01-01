@@ -1,0 +1,103 @@
+{
+ "overload24": {
+  "kind": "burst",
+  "n_requests": 24,
+  "oracle_eos_tokens": 0,
+  "baseline": [
+   {
+    "makespan_ms": 42973.238965001656,
+    "ttft_p95_ms": 36762.79195499956,
+    "exact": 1.0,
+    "inexact": [],
+    "counters": {
+     "steps": 58,
+     "decode_forwards": 251,
+     "decode_tokens": 251,
+     "prefill_chunks": 42,
+     "prefill_tokens": 3637,
+     "prefix_hit_tokens": 0,
+     "full_prompt_hits": 0
+    },
+    "reused": true
+   }
+  ],
+  "optimized": [
+   {
+    "makespan_ms": 28344.89685301378,
+    "ttft_p95_ms": 24926.782050009933,
+    "exact": 1.0,
+    "inexact": [],
+    "counters": {
+     "steps": 58,
+     "decode_forwards": 86,
+     "decode_tokens": 251,
+     "prefill_chunks": 42,
+     "prefill_tokens": 3637,
+     "prefix_hit_tokens": 0,
+     "full_prompt_hits": 0,
+     "hedge_extra_forwards": 30,
+     "hedge_events": 3,
+     "hedge_changed_token": 1
+    }
+   }
+  ],
+  "guards": {
+   "makespan_ok": true
+  },
+  "primary": "ttft_p95_ms",
+  "ratio_B_over_T": 1.4748310424202913,
+  "all_exact": true
+ },
+ "pressure_min": {
+  "kind": "pressure",
+  "n_requests": 5,
+  "oracle_eos_tokens": 0,
+  "baseline": [
+   {
+    "makespan_ms": 15125.982194003882,
+    "ttft_p95_ms": 7128.993225996965,
+    "gap_p95_ms": 1249.2748509976082,
+    "exact": 1.0,
+    "inexact": [],
+    "counters": {
+     "steps": 27,
+     "decode_forwards": 83,
+     "decode_tokens": 83,
+     "prefill_chunks": 10,
+     "prefill_tokens": 1280,
+     "prefix_hit_tokens": 0,
+     "full_prompt_hits": 0
+    },
+    "reused": true
+   }
+  ],
+  "optimized": [
+   {
+    "makespan_ms": 11131.265163989156,
+    "ttft_p95_ms": 6268.482497005607,
+    "gap_p95_ms": 1504.8115420067916,
+    "exact": 1.0,
+    "inexact": [],
+    "counters": {
+     "steps": 27,
+     "decode_forwards": 45,
+     "decode_tokens": 83,
+     "prefill_chunks": 10,
+     "prefill_tokens": 1280,
+     "prefix_hit_tokens": 0,
+     "full_prompt_hits": 0,
+     "hedge_extra_forwards": 19,
+     "hedge_events": 4,
+     "hedge_changed_token": 1
+    }
+   }
+  ],
+  "guards": {
+   "makespan_ok": true,
+   "ttft_ok": true
+  },
+  "primary": "gap_p95_ms",
+  "ratio_B_over_T": 0.8301869145232605,
+  "all_exact": true
+ }
+}

@@ -1,0 +1,40 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:08,  4.90it/s]Loading weights:  37%|███▋      | 125/338 [00:00<00:00, 510.34it/s]Loading weights:  58%|█████▊    | 197/338 [00:00<00:00, 449.86it/s]Loading weights:  75%|███████▌  | 255/338 [00:00<00:00, 451.15it/s]Loading weights:  91%|█████████ | 308/338 [00:00<00:00, 447.21it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 397.67it/s]
+[12:47:10] burst    baseline  trial 1: 281.7s steps=60 {'steps': 60, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 30, 'prefill_tokens': 3840, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}
+[12:54:07] burst    baseline  trial 2: 417.3s steps=60 {'steps': 60, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 30, 'prefill_tokens': 3840, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}
+[13:05:10] burst    baseline  trial 3: 663.0s steps=60 {'steps': 60, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 30, 'prefill_tokens': 3840, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}
+[13:13:16] burst    optimized trial 1: 409.7s steps=57 {'steps': 57, 'decode_forwards': 141, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 0, 'hedge_extra_forwards': 85, 'hedge_events': 7}
+[13:20:10] burst    optimized trial 2: 414.1s steps=57 {'steps': 57, 'decode_forwards': 141, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 0, 'hedge_extra_forwards': 85, 'hedge_events': 7}
+[13:26:26] burst    optimized trial 3: 376.1s steps=57 {'steps': 57, 'decode_forwards': 141, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 0, 'hedge_extra_forwards': 85, 'hedge_events': 7}
+[13:37:05] burst    ablation  trial 1: 625.8s steps=57 {'steps': 57, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 1}
+[13:47:16] burst    ablation  trial 2: 611.4s steps=57 {'steps': 57, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 1}
+[13:56:29] burst    ablation  trial 3: 552.1s steps=57 {'steps': 57, 'decode_forwards': 276, 'decode_tokens': 276, 'prefill_chunks': 22, 'prefill_tokens': 2816, 'prefix_hit_tokens': 1024, 'full_prompt_hits': 4, 'batch_bitwise': 1}
+[13:58:55] pressure baseline  trial 1: 134.6s steps=67 {'steps': 67, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 52, 'prefill_tokens': 6656, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}
+[13:59:59] pressure baseline  trial 2: 63.3s steps=67 {'steps': 67, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 52, 'prefill_tokens': 6656, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}
+[14:01:03] pressure baseline  trial 3: 64.2s steps=67 {'steps': 67, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 52, 'prefill_tokens': 6656, 'prefix_hit_tokens': 0, 'full_prompt_hits': 0}
+[14:01:59] pressure optimized trial 1: 54.7s steps=63 {'steps': 63, 'decode_forwards': 246, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 0, 'hedge_extra_forwards': 184, 'hedge_events': 13}
+[14:02:54] pressure optimized trial 2: 55.2s steps=63 {'steps': 63, 'decode_forwards': 246, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 0, 'hedge_extra_forwards': 184, 'hedge_events': 13}
+[14:03:50] pressure optimized trial 3: 55.5s steps=63 {'steps': 63, 'decode_forwards': 246, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 0, 'hedge_extra_forwards': 184, 'hedge_events': 13}
+[14:04:51] pressure ablation  trial 1: 60.0s steps=63 {'steps': 63, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 1}
+[14:05:51] pressure ablation  trial 2: 59.9s steps=63 {'steps': 63, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 1}
+[14:06:50] pressure ablation  trial 3: 59.0s steps=63 {'steps': 63, 'decode_forwards': 308, 'decode_tokens': 308, 'prefill_chunks': 48, 'prefill_tokens': 6144, 'prefix_hit_tokens': 512, 'full_prompt_hits': 0, 'batch_bitwise': 1}
+wrote results/cpu_twoclocks/guard_run/practice.json
+# Practice summary (NOT official: NONE (CPU run, NOT the official Colab T4))
+
+device=cpu dtype=float16 torch=2.12.0+cpu transformers=5.15.1 threads=6 at 2026-12-17T12:42:27+0530
+
+Medians over trials. Exact = min over trials of the fraction of requests that match the oracle.
+
+| workload | variant | exact (min) | makespan ms | p95 TTFT ms | p95 worst steady gap ms | peak MiB |
+|---|---|---:|---:|---:|---:|---:|
+| burst | baseline | 1.000 | 417279 | 310618 | n/a | n/a (CPU) |
+| burst | optimized | 1.000 | 409727 | 290745 | n/a | n/a (CPU) |
+| burst | ablation | 1.000 | 611429 | 460417 | n/a | n/a (CPU) |
+| pressure | baseline | 1.000 | 64191 | 58984 | 1462 | n/a (CPU) |
+| pressure | optimized | 1.000 | 55183 | 51185 | 4019 | n/a (CPU) |
+| pressure | ablation | 1.000 | 59928 | 54011 | 1377 | n/a (CPU) |
+
+Projected latency points on the PRACTICE traces (official formula `20*min(1, B/(2T))`, our baseline as B):
+
+- burst: ttft_p95_ms B=310618 ms, T=290745 ms, B/T=1.07x, guards={'all_exact': True, 'makespan_ok': True}, points=10.68/20 (if eligible 10.68)
+- pressure: gap_p95_ms B=1462 ms, T=4019 ms, B/T=0.36x, guards={'all_exact': True, 'makespan_ok': True, 'ttft_ok': True}, points=3.64/20 (if eligible 3.64)
+

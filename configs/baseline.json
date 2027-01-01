@@ -1,0 +1,14 @@
+{
+  "name": "baseline",
+  "description": "Plain autoregressive greedy decoding with the target model only.",
+  "target": "qwen2.5-1.5b-instruct-q8_0.gguf",
+  "draft": null,
+  "server_args": [
+    "-c",
+    "4096",
+    "-np",
+    "1",
+    "--no-cache-prompt"
+  ],
+  "spec_args": []
+}
